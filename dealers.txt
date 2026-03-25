@@ -1,0 +1,6 @@
+Tech Zone,077-1234567,Colombo,Laptop,Dell,1200.00,5,Mouse,Logitech,25.00,20,Keyboard,HP,50.00,15
+Digital World,071-9876543,Galle,Monitor,Samsung,300.00,10,Webcam,Logitech,40.00,30,Headphones,Sony,80.00,12
+Power Up,078-1122334,Kandy,Gaming PC,Custom,1500.00,3,Gaming Mouse,Razer,60.00,15,Gaming Keyboard,Corsair,120.00,8
+Electro Hub,070-4455667,Matara,Printer,Epson,250.00,7,Ink Cartridge,Epson,35.00,50,Paper Pack,A4,12.00,100
+Smart Solutions,072-8899001,Kurunegala,Tablet,Samsung,400.00,12,Stylus,Samsung,30.00,40,Tablet Case,Generic,20.00,25
+Global Gadgets,075-2233445,Jaffna,Smartphone,Xiaomi,350.00,8,Charger,Xiaomi,20.00,60,Screen Protector,Generic,10.00,150
